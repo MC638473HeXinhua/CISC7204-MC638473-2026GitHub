@@ -27,12 +27,12 @@ high-exposure group, a gap of −6.01 percentage points. Involuntary part-time f
 −2.9 points in the same direction. Multiple jobholding is the exception: it peaks in the middle
 group at 6.32%. All three high–low gaps keep their sign under every alternative exposure score.
 
-![High minus Low gaps](images/gaps.png)
+![High minus Low gaps](cisc7204-SemesterProject-2026-MC638473/images/gaps.png)
 
 The figure reads left to right by exposure group; the bar under each panel is the signed gap,
 so the reader does not have to subtract the numbers by hand.
 
-![Weighted rates by exposure group](images/rates_by_exposure_group.png)
+![Weighted rates by exposure group](cisc7204-SemesterProject-2026-MC638473/images/rates_by_exposure_group.png)
 
 Each panel uses its own valid denominator and prints the unweighted n at each marker, so a
 six-point fall cannot be made to look like a collapse.
