@@ -38,9 +38,9 @@ High-minus-Low gaps and runs automated validation checks against the stored grou
   each number in the report names the score it uses.
 
 ![High minus Low gaps](images/gaps.png)
-
+Figure 1. High-minus-Low gaps for the three outcomes; the bars are signed differences in percentage points.
 ![Weighted rates by exposure group](images/rates_by_exposure_group.png)
-
+Figure 2. Weighted rates by exposure group, each panel with its own valid denominator and the unweighted n printed at the markers.
 ## Limitation
 
 The design is descriptive and cross-sectional: the gaps describe the supplied 2024 sample and do
