@@ -54,7 +54,7 @@ Commit: `Improve figure captions and explain project findings`
 
 ## Other coursework
 
-- [Assignment 01 — Module 06 final project](https://github.com/MC638473HeXinhua/CISC7204-MC638473-2026GitHub/tree/main/cisc7204-Assgn01-2026-MC638473)
+- [Assignment 01 — Module 01–05 labs and Module 06 final project](https://github.com/MC638473HeXinhua/CISC7204-MC638473-2026GitHub/tree/main/cisc7204-Assgn01-2026-MC638473)
 - [Assignment 02 — Modules 01–05 labs](https://github.com/MC638473HeXinhua/CISC7204-MC638473-2026GitHub/tree/main/cisc7204-Assign02-2026-MC638473)
 
 ## Contact
